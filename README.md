@@ -34,15 +34,6 @@
 
 ---
 
-## 🧩 About Me
-
-- 👩‍💻 Passionate about clean architecture and scalable UI
-- 📱 Experienced in building responsive mobile apps with Flutter
-- 🎯 Focused on user-centered design and smooth UX
-- ✨ Always learning, always improving
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">

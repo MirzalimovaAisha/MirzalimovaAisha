@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  💻 Web & App Developer | 🎨 UI/UX Designer | 🛠 Frontend Engineer
+  💻 Web & App Developer
 </p>
 
 ---
